@@ -189,12 +189,7 @@ The complete implementation is available in the Google Colab notebook.
 - Multilingual NLP research
 - Development of AI tools for regional communities
 
-## ⚠️ Limitations
 
-- Translation quality depends on the coverage and diversity of the custom dataset.
-- Regional expressions may vary across speakers and locations.
-- Unseen dialect vocabulary can affect translation accuracy.
-- The current implementation works with text transcripts rather than directly processing raw audio.
 
 ## 🔮 Future Enhancements
 
@@ -206,12 +201,20 @@ The complete implementation is available in the Google Colab notebook.
 
 ## 👥 Team Members
 
-This project was developed collaboratively by a team of four members.
+This project was collaboratively developed by a team of four members.
+
+| Sl. No. | Team Member Name |
+|---|---|
+| 1 | Spoorthi S V |
+| 2 | Sinchan V |
+| 3 | Sahana Surimutt |
+| 4 | Pranathi B P |
 
 **Team Size:** 4
 
-Each team member contributed to different aspects of the project, including dataset preparation, preprocessing, model development, fine-tuning, and evaluation.
+The team collaboratively contributed to dataset creation, data preprocessing, translation model development, fine-tuning, and performance evaluation.
 
+---
 ## 📌 Conclusion
 
 This project demonstrates a two-stage neural machine translation approach for converting English transcripts into Dharwad Kannada.
