@@ -58,7 +58,7 @@ The output includes the following fields:
 
 This structured output allows comparison between reference and predicted translations and supports the evaluation of dialect translation performance.
 
-![Dharwad Kannada Translation JSON Output](screenshots/translation-output.png)
+![Dharwad Kannada Translation JSON Output](screenshots/output.png)
 
 
 ## 🎯 Objectives
